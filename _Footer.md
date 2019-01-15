@@ -1,1 +1,1 @@
-El objetivo de esta Wiki es gestionar el conocimiento de PAYC
+El objetivo de esta Wiki es gestionar el conocimiento tecnológico de PAYC
