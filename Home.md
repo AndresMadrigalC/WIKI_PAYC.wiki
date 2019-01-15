@@ -1,1 +1,1 @@
-Welcome to the WIKI_PAYC
+Welcome to WIKI_PAYC
