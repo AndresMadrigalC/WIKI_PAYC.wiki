@@ -1,1 +1,1 @@
-[Re-envío de facturas desde el repositorio intermedio](full-URL-of-wiki-page)
+[Re-envío de facturas desde el repositorio intermedio](https://github.com/AndresMadrigalC/WIKI_PAYC/wiki/ENV%C3%8DO-DE-FACTURAS-A-PSL)
