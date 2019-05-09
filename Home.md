@@ -8,7 +8,7 @@ El siguiente es un inventario de entradas por tema:
 
 
 Otra Wiki:
-1. [HOME](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/Hom)
+1. [HOME](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/--HOME--)
 2. [CONTROLADORES](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/CONTROLADORES)
 3. [MODELO DE DATOS](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/MODELO-DE-DATOS)
 4. [MODELOS MATEMÁTICOS](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/MODELOS-MATEM%C3%81TICOS)
