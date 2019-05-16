@@ -20,3 +20,4 @@ Otra Wiki:
 10. [VISTAS CS HTML](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/VISTAS)
 11. [UTILIDADES (CLASES DE OBJETOS EN C#)](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/UTILIDADES)
 12. [TTECLADO EN SYNCFUSION](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/TECLADO-EN-SYNCFUSION)
+13. [PREGUNTAS POR RESOLVER](https://github.com/AndresMadrigalC/WIKI_PAYC/wiki/PREGUNTAS-POR-RESOLVER)
