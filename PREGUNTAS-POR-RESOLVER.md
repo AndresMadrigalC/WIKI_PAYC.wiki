@@ -1,1 +1,1 @@
-1. COMO SOLUCIONAR ENVIAR AL PROCESO new Process() con rutas o paths con espacios como parámetro de ejecución para la consola.
+1. Como solucionar que al ejecutar un proceso desde c# (new Process()) con rutas o paths con espacios como parámetro de ejecución para la consola no genere problemas.
