@@ -21,3 +21,6 @@ Otra Wiki:
 11. [UTILIDADES (CLASES DE OBJETOS EN C#)](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/UTILIDADES)
 12. [TTECLADO EN SYNCFUSION](https://github.com/jaimeparramilic/PROYECTO1-INGRESOS/wiki/TECLADO-EN-SYNCFUSION)
 13. [PREGUNTAS POR RESOLVER](https://github.com/AndresMadrigalC/WIKI_PAYC/wiki/PREGUNTAS-POR-RESOLVER)
+
+PROYECTO 5 (PLATAFORMA SIP)
+1.  [Actualización de modelo de datos de aplicación a través de EF en VS](https://github.com/AndresMadrigalC/WIKI_PAYC/wiki/EXPORTAR-FACTURAS-GOOGLE-CLOUD)
