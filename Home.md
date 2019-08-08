@@ -23,4 +23,4 @@ Otra Wiki:
 13. [PREGUNTAS POR RESOLVER](https://github.com/AndresMadrigalC/WIKI_PAYC/wiki/PREGUNTAS-POR-RESOLVER)
 
 PROYECTO 5 (PLATAFORMA SIP)
-1.  [Actualización de modelo de datos de aplicación a través de EF en VS](https://github.com/AndresMadrigalC/WIKI_PAYC/wiki/EXPORTAR-FACTURAS-GOOGLE-CLOUD)
+1.  [Actualización de modelo de datos de aplicación a través de EF en VS](https://github.com/AndresMadrigalC/WIKI_PAYC/wiki/Actualizaci%C3%B3n-de-modelo-de-datos-de-aplicaci%C3%B3n-a-trav%C3%A9s-de-EF-en-VS)
